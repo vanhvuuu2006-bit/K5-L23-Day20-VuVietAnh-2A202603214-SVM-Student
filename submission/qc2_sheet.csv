@@ -1,0 +1,65 @@
+label_id,clip,frame,track_id,label,qc_code,severity,rule_id,ambiguous_pending,note
+QC-001,c01,0,0,traffic_light,,,,no,Đạt
+QC-002,c01,10,1,traffic_light,,,,no,Đạt
+QC-003,c01,19,2,traffic_light,,,,no,Đạt
+QC-004,c01,0,3,traffic_light,,,,no,Đạt
+QC-005,c01,2,4,traffic_sign,,,,no,Đạt
+QC-006,c01,13,5,traffic_sign,,,,no,Đạt
+QC-007,c01,0,6,traffic_sign,,,,no,Đạt
+QC-008,c01,2,7,traffic_sign,,,,no,Đạt
+QC-009,c02,0,0,traffic_light,,,,no,Đạt
+QC-010,c02,6,1,traffic_light,,,,no,Đạt
+QC-011,c02,13,2,traffic_light,,,,no,Đạt
+QC-012,c02,0,3,traffic_light,,,,no,Đạt
+QC-013,c02,6,4,traffic_sign,,,,no,Đạt
+QC-014,c02,11,5,traffic_sign,,,,no,Đạt
+QC-015,c02,1,6,drivable,,,,no,Đạt
+QC-016,c02,10,7,traffic_light,,,,no,Đạt
+QC-017,c03,1,0,drivable,QCV-23,nhẹ,R-TRK-02,no,"Polygon drivable nhảy biên 63,5 px từ f0 sang f1"
+QC-018,c03,1,1,traffic_light,,,R-LIGHT-01,yes,Hộp đèn đếm ngược đi kèm đèn chính chờ duyệt CR-01 (EC-01)
+QC-019,c03,19,0,drivable,,,,no,Đạt
+QC-020,c03,0,1,traffic_light,,,,no,Đạt
+QC-021,c03,5,2,traffic_light,,,,no,Đạt
+QC-022,c03,1,3,traffic_light,,,,no,Đạt
+QC-023,c03,0,4,traffic_light,,,,no,Đạt
+QC-024,c03,10,5,traffic_light,,,,no,Đạt
+QC-025,c04,1,5,traffic_light,QCV-22,chính,R-LIGHT-01,no,Thuộc tính color của traffic_light nhấp nháy tại f1 (< 3 frame)
+QC-026,c04,2,2,road_curb,QCV-23,nhẹ,R-TRK-02,no,"Polyline road_curb nhảy 12,5 px từ f1 sang f2"
+QC-027,c04,19,0,drivable,,,,no,Đạt
+QC-028,c04,0,1,road_curb,,,,no,Đạt
+QC-029,c04,10,2,road_curb,,,,no,Đạt
+QC-030,c04,19,3,lane,,,,no,Đạt
+QC-031,c04,0,4,traffic_light,,,,no,Đạt
+QC-032,c04,10,5,traffic_light,,,,no,Đạt
+QC-033,c05,0,0,drivable,,,,no,Đạt
+QC-034,c05,10,1,road_curb,,,,no,Đạt
+QC-035,c05,19,2,lane,,,,no,Đạt
+QC-036,c05,0,3,lane,,,,no,Đạt
+QC-037,c05,10,4,traffic_sign,,,,no,Đạt
+QC-038,c05,19,5,traffic_sign,,,,no,Đạt
+QC-039,c05,0,6,traffic_sign,,,,no,Đạt
+QC-040,c05,13,7,traffic_sign,,,,no,Đạt
+QC-041,c06,0,0,road_curb,,,,no,Đạt
+QC-042,c06,10,1,road_curb,,,,no,Đạt
+QC-043,c06,19,2,lane,,,,no,Đạt
+QC-044,c06,0,3,lane,,,,no,Đạt
+QC-045,c06,10,4,lane,,,,no,Đạt
+QC-046,c06,19,5,drivable,,,,no,Đạt
+QC-047,c06,0,6,drivable,,,,no,Đạt
+QC-048,c06,10,7,drivable,,,,no,Đạt
+QC-049,c08,0,0,traffic_sign,QCV-24,chính,R-TRK-02,no,Track traffic_sign chỉ có 2 frame (< 3 frame)
+QC-050,c08,1,1,traffic_sign,,,R-TRK-02,yes,Cụm 4 biển cấm xếp sát nhau trên cột chờ duyệt CR-02 (EC-02)
+QC-051,c08,1,0,traffic_sign,,,,no,Đạt
+QC-052,c08,0,1,traffic_sign,,,,no,Đạt
+QC-053,c08,10,2,traffic_sign,,,,no,Đạt
+QC-054,c08,19,3,traffic_sign,,,,no,Đạt
+QC-055,c08,0,4,traffic_sign,,,,no,Đạt
+QC-056,c08,10,5,traffic_sign,,,,no,Đạt
+QC-057,c09,7,3,lane,QCV-23,nhẹ,R-TRK-02,no,"Polyline lane nhảy 10,6 px từ f6 sang f7"
+QC-058,c09,10,0,drivable,,,,no,Đạt
+QC-059,c09,18,1,road_curb,,,,no,Đạt
+QC-060,c09,0,2,road_curb,,,,no,Đạt
+QC-061,c09,6,3,lane,,,,no,Đạt
+QC-062,c09,18,4,traffic_light,,,,no,Đạt
+QC-063,c09,0,5,traffic_light,,,,no,Đạt
+QC-064,c09,10,6,traffic_light,,,,no,Đạt
