@@ -1,0 +1,202 @@
+<?xml version='1.0' encoding='utf-8'?>
+<annotations>
+  <version>1.1</version>
+  <meta>
+    <task>
+      <id>10</id>
+      <name>Nguoi4_c10</name>
+      <size>5</size>
+      <mode>interpolation</mode>
+      <overlap>5</overlap>
+      <bugtracker />
+      <created>2026-12-05 04:52:59.850388+00:00</created>
+      <updated>2026-12-05 04:52:59.850388+00:00</updated>
+      <subset>Default</subset>
+      <start_frame>0</start_frame>
+      <stop_frame>4</stop_frame>
+      <frame_filter />
+      <labels>
+        <label>
+          <name>drivable</name>
+          <color>#2ca02c</color>
+          <type>polygon</type>
+          <attributes>
+            <attribute>
+              <name>area_type</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>direct</default_value>
+              <values>direct
+alternative</values>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>lane</name>
+          <color>#ffd400</color>
+          <type>polyline</type>
+          <attributes>
+            <attribute>
+              <name>position</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>L1</default_value>
+              <values>L1
+R1
+L2
+R2
+other</values>
+            </attribute>
+            <attribute>
+              <name>style</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>solid</default_value>
+              <values>solid
+dashed</values>
+            </attribute>
+            <attribute>
+              <name>color</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>white</default_value>
+              <values>white
+yellow
+other</values>
+            </attribute>
+            <attribute>
+              <name>kind</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>single</default_value>
+              <values>single
+double</values>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>road_curb</name>
+          <color>#ff7f0e</color>
+          <type>polyline</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>traffic_light</name>
+          <color>#d62728</color>
+          <type>rectangle</type>
+          <attributes>
+            <attribute>
+              <name>color</name>
+              <mutable>True</mutable>
+              <input_type>select</input_type>
+              <default_value>red</default_value>
+              <values>red
+yellow
+green
+off
+unknown</values>
+            </attribute>
+            <attribute>
+              <name>type</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>vehicle</default_value>
+              <values>vehicle
+pedestrian
+beacon</values>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>traffic_sign</name>
+          <color>#1f77b4</color>
+          <type>rectangle</type>
+          <attributes>
+            <attribute>
+              <name>group</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>prohibitory</default_value>
+              <values>prohibitory
+mandatory
+warning
+information
+supplementary
+other</values>
+            </attribute>
+          </attributes>
+        </label>
+      </labels>
+      <segments>
+        <segment>
+          <id>10</id>
+          <start>0</start>
+          <stop>4</stop>
+          <url>http://localhost:8080/api/jobs/10</url>
+        </segment>
+      </segments>
+      <owner>
+        <username />
+        <email />
+      </owner>
+      <assignee />
+      <original_size>
+        <width>1280</width>
+        <height>720</height>
+      </original_size>
+    </task>
+    <dumped>2026-12-05 04:52:59.850388+00:00</dumped>
+  </meta>
+  <track id="0" label="traffic_sign" source="manual">
+    <box frame="0" outside="0" occluded="0" keyframe="1" xtl="1168.00" ytl="242.00" xbr="1220.00" ybr="302.00" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box frame="1" outside="0" occluded="0" keyframe="1" xtl="1180.00" ytl="238.00" xbr="1242.00" ybr="300.00" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box frame="2" outside="0" occluded="0" keyframe="1" xtl="1194.00" ytl="238.00" xbr="1258.00" ybr="300.00" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box frame="3" outside="0" occluded="0" keyframe="1" xtl="1208.00" ytl="226.00" xbr="1280.00" ybr="300.00" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box frame="4" outside="0" occluded="0" keyframe="1" xtl="1228.00" ytl="218.00" xbr="1280.00" ybr="288.00" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+  </track>
+  <track id="1" label="traffic_sign" source="manual">
+    <box frame="0" outside="0" occluded="0" keyframe="1" xtl="1180.00" ytl="312.00" xbr="1220.00" ybr="350.00" z_order="0">
+      <attribute name="group">warning</attribute>
+    </box>
+    <box frame="1" outside="0" occluded="0" keyframe="1" xtl="1188.00" ytl="310.00" xbr="1236.00" ybr="350.00" z_order="0">
+      <attribute name="group">warning</attribute>
+    </box>
+    <box frame="2" outside="0" occluded="0" keyframe="1" xtl="1204.00" ytl="302.00" xbr="1256.00" ybr="348.00" z_order="0">
+      <attribute name="group">warning</attribute>
+    </box>
+    <box frame="3" outside="0" occluded="0" keyframe="1" xtl="1228.00" ytl="302.00" xbr="1276.00" ybr="344.00" z_order="0">
+      <attribute name="group">warning</attribute>
+    </box>
+    <box frame="4" outside="0" occluded="0" keyframe="1" xtl="1240.00" ytl="302.00" xbr="1280.00" ybr="340.00" z_order="0">
+      <attribute name="group">warning</attribute>
+    </box>
+  </track>
+  <track id="2" label="drivable" source="manual">
+    <polygon frame="0" outside="0" occluded="0" keyframe="1" points="330.00,720.00;450.00,640.00;540.00,525.00;600.00,490.00;700.00,480.00;900.00,470.00;1280.00,600.00;1280.00,720.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polygon frame="1" outside="0" occluded="0" keyframe="1" points="337.50,720.00;442.50,640.00;537.50,530.00;600.00,492.50;700.00,481.20;900.00,472.50;1280.00,610.00;1280.00,720.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polygon frame="2" outside="0" occluded="0" keyframe="1" points="345.00,720.00;435.00,640.00;535.00,535.00;600.00,495.00;700.00,482.50;900.00,475.00;1280.00,620.00;1280.00,720.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polygon frame="3" outside="0" occluded="0" keyframe="1" points="352.50,720.00;427.50,640.00;532.50,540.00;600.00,497.50;700.00,483.80;900.00,477.50;1280.00,630.00;1280.00,720.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polygon frame="4" outside="0" occluded="0" keyframe="1" points="360.00,720.00;420.00,640.00;530.00,545.00;600.00,500.00;700.00,485.00;900.00,480.00;1280.00,640.00;1280.00,720.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+  </track>
+</annotations>
