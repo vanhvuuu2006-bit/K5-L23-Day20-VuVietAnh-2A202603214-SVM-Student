@@ -24,7 +24,7 @@ Không có (0 track missed trên phạm vi 5 lớp cốt lõi ở `c04 f0–f19`
 
 | Trạng thái | Track model | Track đã sửa | Lớp | Lý do sửa |
 |---|---|---|---|---|
-| accept | 0 | 0 | drivable | — |
+| accept | 0 | 0 | drivable | — | - |
 | edit | 1 | 1 | road_curb | hình |Bị lệch 1 chút|
 | edit | 2 | 2 | road_curb | hình |Bị lệch 1 chút|
 | edit | 3 | 3 | lane | hình |Bị lệch 1 chút|
