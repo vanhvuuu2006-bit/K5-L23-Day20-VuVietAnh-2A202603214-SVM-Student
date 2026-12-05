@@ -4,11 +4,10 @@
   <meta>
     <task>
       <id>7</id>
-      <name>Nguoi4_c07</name>
+      <name>03214_c07_quang</name>
       <size>5</size>
       <mode>interpolation</mode>
       <overlap>5</overlap>
-      <bugtracker />
       <created>2026-12-05 04:52:59.848654+00:00</created>
       <updated>2026-12-05 04:52:59.848654+00:00</updated>
       <subset>Default</subset>
@@ -133,14 +132,8 @@ other</values>
           <id>7</id>
           <start>0</start>
           <stop>4</stop>
-          <url>http://localhost:8080/api/jobs/7</url>
-        </segment>
+          </segment>
       </segments>
-      <owner>
-        <username />
-        <email />
-      </owner>
-      <assignee />
       <original_size>
         <width>1280</width>
         <height>720</height>

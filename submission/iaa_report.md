@@ -50,8 +50,8 @@ CI bootstrap lấy mẫu lại theo track-frame trong clip này. Các frame li�
 
 ### Tệp đầu vào (SHA-256)
 
-- `03214_c09_hoang.xml` · `ebfb9cb7b1d88821d900f3837aa8b4fa354959a1ad0e5bab587e0c2c1a54906f`
-- `03214_c09_vietanh.xml` · `5cf68b74757765c01db1d671be8b6e991191e6c54c82126e381f0bb9255141ca`
+- `03214_c09_hoang.xml` · `697775379a6afaad2f1e31651f7397ac0201794e877f5ef1ff4c2e7ab5c6f345`
+- `03214_c09_vietanh.xml` · `3c4429c5cb70cc4e1bbea9b715a919da5c6e45dcf1df1d6d74a3fe0bf63d035b`
 
 ## IAA v1
 
@@ -103,8 +103,8 @@ CI bootstrap lấy mẫu lại theo track-frame trong clip này. Các frame li�
 
 ### Tệp đầu vào (SHA-256)
 
-- `03214_c09_hoang.xml` · `1aa939f4b3418c4ac495f02cf6c2d2e23a27f772d795e4fe380c5300bdc3843d`
-- `03214_c09_vietanh.xml` · `29156840a282212a83f3f5ef8ec28a103c54c828cb2484fdd34825fdbc9c736f`
+- `03214_c09_hoang.xml` · `9240b4585fd56d8410ec30fa598c47804b738da33e4eef794b98cd83095c07fb`
+- `03214_c09_vietanh.xml` · `c667ae69c299d74f474a95bb5371898a36e69cabd7fbb578fd2d87ae249696b5`
 
 ## Phân tích bất đồng
 

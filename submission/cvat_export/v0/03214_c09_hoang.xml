@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <annotations>
   <version>1.1</version>
   <meta>
@@ -7,26 +7,19 @@
       <size>20</size>
       <mode>annotation</mode>
       <overlap>0</overlap>
-      <bugtracker></bugtracker>
       <created>2026-12-04 10:13:45.745051+00:00</created>
       <updated>2026-12-04 10:42:55.652385+00:00</updated>
       <subset>default</subset>
       <start_frame>0</start_frame>
       <stop_frame>19</stop_frame>
-      <frame_filter></frame_filter>
+      <frame_filter />
       <segments>
         <segment>
           <id>28</id>
           <start>0</start>
           <stop>19</stop>
-          <url>http://localhost:8080/api/jobs/28/dataset/export/api/jobs/28</url>
-        </segment>
+          </segment>
       </segments>
-      <owner>
-        <username>26ai.hoangnvm</username>
-        <email>26ai.hoangnvm@vinuni.edu.vn</email>
-      </owner>
-      <assignee></assignee>
       <labels>
         <label>
           <name>lane</name>

@@ -1,11 +1,11 @@
 {
   "files": [
-    ".\\submission\\cvat_export\\v0\\03214_c09_vietanh.xml",
-    ".\\submission\\cvat_export\\v0\\03214_c09_hoang.xml"
+    "submission/cvat_export/v0/03214_c09_hoang.xml",
+    "submission/cvat_export/v0/03214_c09_vietanh.xml"
   ],
   "annotators": [
-    "vietanh",
-    "hoang"
+    "hoang",
+    "vietanh"
   ],
   "n_frames": 20,
   "frames_used": "all",
@@ -13,8 +13,8 @@
   "polyline_match_px": 20.0,
   "pairs": [
     {
-      "a": "vietanh",
-      "b": "hoang",
+      "a": "hoang",
+      "b": "vietanh",
       "per_class": {
         "drivable": {
           "tp": 20,
@@ -27,8 +27,8 @@
         },
         "lane": {
           "tp": 0,
-          "fp": 19,
-          "fn": 0,
+          "fp": 0,
+          "fn": 19,
           "precision": 0.0,
           "recall": 0.0,
           "f1": 0.0,
@@ -38,8 +38,8 @@
         },
         "road_curb": {
           "tp": 0,
-          "fp": 39,
-          "fn": 0,
+          "fp": 0,
+          "fn": 39,
           "precision": 0.0,
           "recall": 0.0,
           "f1": 0.0,
@@ -49,19 +49,19 @@
         },
         "traffic_light": {
           "tp": 53,
-          "fp": 17,
-          "fn": 96,
-          "precision": 0.7571428571428571,
-          "recall": 0.35570469798657717,
+          "fp": 96,
+          "fn": 17,
+          "precision": 0.35570469798657717,
+          "recall": 0.7571428571428571,
           "f1": 0.4840182648401826,
           "kind": "rectangle"
         },
         "traffic_sign": {
           "tp": 37,
-          "fp": 14,
-          "fn": 43,
-          "precision": 0.7254901960784313,
-          "recall": 0.4625,
+          "fp": 43,
+          "fn": 14,
+          "precision": 0.4625,
+          "recall": 0.7254901960784313,
           "f1": 0.5648854961832062,
           "kind": "rectangle"
         }
@@ -141,15 +141,15 @@
   ],
   "flicker": [
     {
-      "annotator": "vietanh",
-      "flicker": 0,
-      "track_frames": 249,
-      "tracks": []
-    },
-    {
       "annotator": "hoang",
       "flicker": 0,
       "track_frames": 199,
+      "tracks": []
+    },
+    {
+      "annotator": "vietanh",
+      "flicker": 0,
+      "track_frames": 249,
       "tracks": []
     }
   ],

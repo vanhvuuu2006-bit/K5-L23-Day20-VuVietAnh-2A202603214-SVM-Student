@@ -1,8 +1,8 @@
 {
   "v0": {
     "files": [
-      ".\\submission\\cvat_export\\v0\\03214_c09_hoang.xml",
-      ".\\submission\\cvat_export\\v0\\03214_c09_vietanh.xml"
+      "submission/cvat_export/v0/03214_c09_hoang.xml",
+      "submission/cvat_export/v0/03214_c09_vietanh.xml"
     ],
     "annotators": [
       "hoang",
@@ -158,8 +158,8 @@
   },
   "v1": {
     "files": [
-      ".\\submission\\cvat_export\\v1\\03214_c09_hoang.xml",
-      ".\\submission\\cvat_export\\v1\\03214_c09_vietanh.xml"
+      "submission/cvat_export/v1/03214_c09_hoang.xml",
+      "submission/cvat_export/v1/03214_c09_vietanh.xml"
     ],
     "annotators": [
       "hoang",

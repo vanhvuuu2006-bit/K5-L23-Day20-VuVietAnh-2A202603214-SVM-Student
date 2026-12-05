@@ -1,18 +1,18 @@
 # Báo cáo đồng thuận (IAA)
 
-- File: 03214_c09_vietanh.xml, 03214_c09_hoang.xml
+- File: 03214_c09_hoang.xml, 03214_c09_vietanh.xml
 - Frame dùng: tất cả 20
 - Ghép box/polygon khi IoU ≥ 0,50; polyline khi lệch ≤ 20 px
 
-## vietanh ↔ hoang
+## hoang ↔ vietanh
 
 | Lớp | Kiểu | TP | FP | FN | Precision | Recall | F1 | Lệch TB (px) | ≤ 5 px |
 |---|---|---|---|---|---|---|---|---|---|
 | drivable | polygon | 20 | 0 | 0 | 1,00 | 1,00 | 1,00 | — | — |
-| lane | polyline | 0 | 19 | 0 | 0,00 | 0,00 | 0,00 | — | — |
-| road_curb | polyline | 0 | 39 | 0 | 0,00 | 0,00 | 0,00 | — | — |
-| traffic_light | rectangle | 53 | 17 | 96 | 0,76 | 0,36 | 0,48 | — | — |
-| traffic_sign | rectangle | 37 | 14 | 43 | 0,73 | 0,46 | 0,56 | — | — |
+| lane | polyline | 0 | 0 | 19 | 0,00 | 0,00 | 0,00 | — | — |
+| road_curb | polyline | 0 | 0 | 39 | 0,00 | 0,00 | 0,00 | — | — |
+| traffic_light | rectangle | 53 | 96 | 17 | 0,36 | 0,76 | 0,48 | — | — |
+| traffic_sign | rectangle | 37 | 43 | 14 | 0,46 | 0,73 | 0,56 | — | — |
 
 F1 gộp (micro): **0,49**
 
@@ -41,7 +41,7 @@ CI bootstrap lấy mẫu lại theo track-frame trong clip này. Các frame li�
 
 | Annotator | Flicker | Track-frame | Track có flicker |
 |---|---|---|---|
-| vietanh | 0 | 249 | — |
 | hoang | 0 | 199 | — |
+| vietanh | 0 | 249 | — |
 
 Đổi thật được ước lượng bằng cách bỏ đoạn ngắn hơn `--min-run` frame; nếu có file `--real-changes`, dùng file đó.
