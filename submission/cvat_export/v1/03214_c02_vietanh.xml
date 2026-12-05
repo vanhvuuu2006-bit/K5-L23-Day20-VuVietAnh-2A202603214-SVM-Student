@@ -1,0 +1,707 @@
+<?xml version="1.0" encoding="utf-8"?>
+<annotations>
+  <version>1.1</version>
+  <meta>
+    <job>
+      <id>10</id>
+      <size>20</size>
+      <mode>annotation</mode>
+      <overlap>0</overlap>
+      <bugtracker></bugtracker>
+      <created>2026-12-04 17:10:21.859025+00:00</created>
+      <updated>2026-12-05 03:38:11.176258+00:00</updated>
+      <subset>default</subset>
+      <start_frame>0</start_frame>
+      <stop_frame>19</stop_frame>
+      <frame_filter></frame_filter>
+      <segments>
+        <segment>
+          <id>10</id>
+          <start>0</start>
+          <stop>19</stop>
+          <url>http://localhost:8080/api/jobs/10/dataset/export/api/jobs/10</url>
+        </segment>
+      </segments>
+      <owner>
+        <username>vanhzxje</username>
+        <email></email>
+      </owner>
+      <assignee></assignee>
+      <labels>
+        <label>
+          <name>lane</name>
+          <color>#ffd400</color>
+          <type>polyline</type>
+          <attributes>
+            <attribute>
+              <name>position</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>L1</default_value>
+              <values>L1
+R1
+L2
+R2
+other</values>
+            </attribute>
+            <attribute>
+              <name>style</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>solid</default_value>
+              <values>solid
+dashed</values>
+            </attribute>
+            <attribute>
+              <name>color</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>white</default_value>
+              <values>white
+yellow
+other</values>
+            </attribute>
+            <attribute>
+              <name>kind</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>single</default_value>
+              <values>single
+double</values>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>road_curb</name>
+          <color>#ff7f0e</color>
+          <type>polyline</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>drivable</name>
+          <color>#2ca02c</color>
+          <type>polygon</type>
+          <attributes>
+            <attribute>
+              <name>area_type</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>direct</default_value>
+              <values>direct
+alternative</values>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>road_arrow</name>
+          <color>#17becf</color>
+          <type>polygon</type>
+          <attributes>
+            <attribute>
+              <name>direction</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>straight</default_value>
+              <values>straight
+left
+right
+straight_left
+straight_right
+u_turn
+other</values>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>traffic_light</name>
+          <color>#d62728</color>
+          <type>rectangle</type>
+          <attributes>
+            <attribute>
+              <name>color</name>
+              <mutable>True</mutable>
+              <input_type>select</input_type>
+              <default_value>unknown</default_value>
+              <values>red
+yellow
+green
+off
+unknown</values>
+            </attribute>
+            <attribute>
+              <name>type</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>vehicle</default_value>
+              <values>vehicle
+pedestrian
+beacon</values>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>traffic_sign</name>
+          <color>#1f77b4</color>
+          <type>rectangle</type>
+          <attributes>
+            <attribute>
+              <name>group</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>prohibitory</default_value>
+              <values>prohibitory
+mandatory
+warning
+information
+supplementary
+other</values>
+            </attribute>
+          </attributes>
+        </label>
+      </labels>
+    </job>
+    <dumped>2026-12-05 03:38:27.188964+00:00</dumped>
+  </meta>
+  <image id="0" name="TeamX_c02_001.jpg" width="1280" height="720">
+    <box label="traffic_light" source="manual" occluded="0" xtl="587.60" ytl="437.88" xbr="596.60" ybr="445.88" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="599.60" ytl="433.55" xbr="605.60" ybr="449.55" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="619.45" ytl="435.21" xbr="628.45" ybr="443.21" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="632.11" ytl="433.21" xbr="640.11" ybr="450.21" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="184.00" ytl="353.26" xbr="240.65" ybr="408.88" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="188.30" ytl="412.81" xbr="240.76" ybr="463.41" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+  </image>
+  <image id="1" name="TeamX_c02_002.jpg" width="1280" height="720">
+    <box label="traffic_light" source="manual" occluded="0" xtl="587.66" ytl="437.60" xbr="599.30" ybr="445.60" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="601.99" ytl="434.94" xbr="607.99" ybr="450.94" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="614.06" ytl="437.50" xbr="623.06" ybr="445.50" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="637.71" ytl="431.65" xbr="646.71" ybr="448.65" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="148.63" ytl="341.19" xbr="226.80" ybr="404.10" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="153.37" ytl="407.12" xbr="225.70" ybr="465.10" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <polygon label="drivable" source="manual" occluded="0" points="0.00,695.37;187.10,625.69;224.46,618.02;275.22,608.45;290.55,601.74;321.20,583.54;348.01,575.88;395.91,559.60;419.85,548.10;424.64,566.30;427.51,586.42;431.34,595.04;442.84,593.12;450.50,585.46;464.87,578.75;467.74,565.34;467.74,554.81;489.77,550.02;499.35,549.06;507.01,549.06;507.01,591.20;514.68,608.45;519.46,640.05;520.42,650.59;522.34,660.17;546.28,651.55;556.82,641.01;655.47,629.52;655.47,629.52;688.04,637.18;697.62,658.25;739.76,661.13;742.64,648.67;743.59,632.39;744.55,611.32;746.47,591.20;741.68,569.17;740.72,560.55;800.10,586.42;825.01,593.12;838.42,601.74;848.95,625.69;856.62,639.10;880.56,649.63;907.38,655.38;917.92,634.31;929.41,623.77;936.11,625.69;941.86,621.85;1280.00,720.00;0.00,720.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <box label="traffic_light" source="manual" occluded="0" xtl="749.84" ytl="439.16" xbr="762.10" ybr="462.33" z_order="0">
+      <attribute name="color">unknown</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="750.29" ytl="425.13" xbr="761.20" ybr="434.93" z_order="0">
+      <attribute name="color">unknown</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+  </image>
+  <image id="2" name="TeamX_c02_003.jpg" width="1280" height="720">
+    <box label="traffic_light" source="manual" occluded="0" xtl="588.99" ytl="437.53" xbr="601.20" ybr="445.53" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="603.86" ytl="436.00" xbr="609.60" ybr="446.40" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="623.91" ytl="437.53" xbr="632.30" ybr="444.51" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="639.03" ytl="431.21" xbr="646.20" ybr="446.50" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="129.52" ytl="334.03" xbr="199.00" ybr="396.80" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="129.52" ytl="399.50" xbr="206.20" ybr="466.10" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <polygon label="drivable" source="manual" occluded="0" points="0.00,695.37;187.10,625.69;224.46,618.02;275.22,608.45;290.55,601.74;321.20,583.54;348.01,575.88;395.91,559.60;419.85,548.10;421.45,554.17;425.60,573.01;428.79,589.29;435.18,594.40;445.39,590.57;455.29,583.22;465.83,574.28;467.74,561.83;475.09,553.21;492.96,549.70;495.52,549.70;501.90,549.06;507.01,549.06;507.01,591.20;511.35,614.80;515.04,643.90;516.28,659.69;517.56,666.08;537.49,666.30;554.15,658.04;554.35,647.64;650.52,642.21;672.23,647.32;686.88,663.30;693.05,658.67;727.11,666.78;729.02,658.48;745.06,651.63;745.70,637.58;752.64,615.34;751.69,593.02;751.05,587.27;749.71,580.80;788.57,590.21;789.17,583.44;807.11,581.98;825.65,596.63;840.97,614.83;850.55,626.64;870.03,641.65;890.46,649.95;905.46,639.41;922.07,634.31;926.54,635.58;930.37,633.03;933.88,626.01;939.95,623.13;941.86,621.85;1280.00,720.00;0.00,720.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <box label="traffic_light" source="manual" occluded="0" xtl="752.29" ytl="436.57" xbr="764.54" ybr="459.74" z_order="0">
+      <attribute name="color">unknown</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="753.02" ytl="424.98" xbr="763.93" ybr="434.79" z_order="0">
+      <attribute name="color">unknown</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+  </image>
+  <image id="3" name="TeamX_c02_004.jpg" width="1280" height="720">
+    <box label="traffic_light" source="manual" occluded="0" xtl="589.88" ytl="436.27" xbr="602.50" ybr="445.27" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="604.02" ytl="435.70" xbr="611.70" ybr="445.00" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="622.76" ytl="434.97" xbr="631.76" ybr="443.97" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="640.21" ytl="433.30" xbr="648.10" ybr="443.90" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="100.50" ytl="325.60" xbr="179.90" ybr="389.20" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="102.65" ytl="390.21" xbr="179.40" ybr="460.30" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <polygon label="drivable" source="manual" occluded="0" points="0.00,695.37;187.10,625.69;224.46,618.02;275.22,608.45;290.55,601.74;321.20,583.54;348.01,575.88;395.91,559.60;419.85,548.10;423.04,560.24;426.56,579.71;430.07,592.16;439.01,593.76;447.95,588.01;460.08,580.99;466.78,569.81;467.74,558.32;482.43,551.61;496.16,549.38;501.27,549.38;504.46,549.06;507.01,549.06;507.01,591.20;508.03,621.15;510.62,647.75;512.14,668.80;512.78,671.99;528.69,681.05;551.47,675.07;551.87,654.27;645.56,654.91;656.41,657.46;676.14,668.35;688.47,659.08;714.45,672.44;715.41,668.29;746.53,670.86;746.85,663.84;758.82,639.47;761.69,616.86;761.37,613.98;758.71,601.05;777.03,594.01;778.23,580.47;789.20,570.84;812.88,591.52;832.99,603.98;844.48,614.19;859.49,633.67;873.54,644.52;893.01,644.52;914.72,644.84;916.96,645.48;918.87,644.20;925.90,630.16;933.56,623.13;941.86,621.85;1280.00,720.00;0.00,720.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <box label="traffic_light" source="manual" occluded="0" xtl="755.40" ytl="437.46" xbr="767.66" ybr="460.63" z_order="0">
+      <attribute name="color">unknown</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="754.58" ytl="424.98" xbr="765.49" ybr="434.79" z_order="0">
+      <attribute name="color">unknown</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+  </image>
+  <image id="4" name="TeamX_c02_005.jpg" width="1280" height="720">
+    <box label="traffic_light" source="manual" occluded="0" xtl="589.79" ytl="436.33" xbr="602.80" ybr="445.33" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="604.81" ytl="435.60" xbr="611.40" ybr="444.60" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="624.87" ytl="435.12" xbr="633.87" ybr="444.12" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="639.88" ytl="435.40" xbr="648.10" ybr="442.80" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="72.62" ytl="315.31" xbr="159.80" ybr="386.00" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="77.71" ytl="386.11" xbr="158.30" ybr="459.20" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <polygon label="drivable" source="manual" occluded="0" points="0.00,695.37;187.10,625.69;224.46,618.02;275.22,608.45;290.55,601.74;321.20,583.54;348.01,575.88;395.91,559.60;419.85,548.10;424.64,566.30;427.51,586.42;431.34,595.04;442.84,593.12;450.50,585.46;464.87,578.75;467.74,565.34;467.74,554.81;489.77,550.02;499.35,549.06;507.01,549.06;507.01,591.20;504.70,627.50;506.20,651.60;508.00,677.90;519.90,695.80;548.80,692.10;549.40,660.90;640.60,667.60;665.40,673.40;683.90,659.50;701.80,678.10;748.00,690.10;765.00,663.60;771.70,640.70;767.70,621.30;765.50,597.80;767.30,577.50;771.30,559.70;800.10,586.42;825.01,593.12;838.42,601.74;848.95,625.69;856.62,639.10;880.56,649.63;907.38,655.38;917.92,634.31;929.41,623.77;936.11,625.69;941.86,621.85;1280.00,720.00;0.00,720.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <box label="traffic_light" source="manual" occluded="0" xtl="757.58" ytl="436.32" xbr="769.84" ybr="459.49" z_order="0">
+      <attribute name="color">unknown</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="757.07" ytl="423.64" xbr="767.98" ybr="433.44" z_order="0">
+      <attribute name="color">unknown</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+  </image>
+  <image id="5" name="TeamX_c02_006.jpg" width="1280" height="720">
+    <box label="traffic_light" source="manual" occluded="0" xtl="589.78" ytl="435.39" xbr="602.60" ybr="443.39" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="605.89" ytl="433.30" xbr="614.20" ybr="444.10" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="624.90" ytl="435.30" xbr="634.90" ybr="443.30" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="640.42" ytl="430.69" xbr="648.42" ybr="445.59" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="49.93" ytl="303.42" xbr="131.00" ybr="377.90" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="51.19" ytl="382.12" xbr="141.20" ybr="456.80" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <polygon label="drivable" source="manual" occluded="0" points="0.00,695.37;187.10,625.69;224.46,618.02;275.22,608.45;290.55,601.74;321.20,583.54;348.01,575.88;395.91,559.60;419.85,548.10;424.64,566.30;427.51,586.42;431.34,595.04;442.84,593.12;450.50,585.46;464.87,578.75;467.74,565.34;467.74,554.81;489.77,550.02;499.35,549.06;507.01,549.06;507.01,591.20;504.70,627.50;506.20,651.60;508.00,677.90;519.90,695.80;548.80,692.10;549.40,660.90;640.60,667.60;665.40,673.40;683.90,659.50;701.80,678.10;748.00,690.10;765.00,663.60;771.70,640.70;767.70,621.30;765.50,597.80;767.30,577.50;771.30,559.70;800.10,586.42;825.01,593.12;838.42,601.74;848.95,625.69;856.62,639.10;880.56,649.63;907.38,655.38;917.92,634.31;929.41,623.77;936.11,625.69;941.86,621.85;1280.00,720.00;0.00,720.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <box label="traffic_light" source="manual" occluded="0" xtl="759.76" ytl="435.18" xbr="772.02" ybr="458.35" z_order="0">
+      <attribute name="color">unknown</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="759.56" ytl="422.29" xbr="770.47" ybr="432.09" z_order="0">
+      <attribute name="color">unknown</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+  </image>
+  <image id="6" name="TeamX_c02_007.jpg" width="1280" height="720">
+    <box label="traffic_light" source="manual" occluded="0" xtl="592.34" ytl="436.42" xbr="603.53" ybr="444.42" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="606.13" ytl="436.30" xbr="613.70" ybr="445.20" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="625.66" ytl="436.46" xbr="635.66" ybr="444.46" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="642.30" ytl="432.80" xbr="650.10" ybr="443.70" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="29.98" ytl="294.70" xbr="118.50" ybr="375.60" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="28.75" ytl="375.80" xbr="116.50" ybr="456.40" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <polygon label="drivable" source="manual" occluded="0" points="0.00,695.37;187.10,625.69;224.46,618.02;275.22,608.45;290.55,601.74;321.20,583.54;348.01,575.88;395.91,559.60;419.85,548.10;424.64,566.30;427.51,586.42;431.34,595.04;442.84,593.12;450.50,585.46;464.87,578.75;467.74,565.34;467.74,554.81;489.77,550.02;499.35,549.06;507.01,549.06;507.01,591.20;504.70,627.50;506.20,651.60;508.00,677.90;519.90,695.80;548.80,692.10;549.40,660.90;640.60,667.60;665.40,673.40;683.90,659.50;701.80,678.10;748.00,690.10;765.00,663.60;771.70,640.70;767.70,621.30;765.50,597.80;767.30,577.50;771.30,559.70;800.10,586.42;825.01,593.12;838.42,601.74;848.95,625.69;856.62,639.10;880.56,649.63;907.38,655.38;917.92,634.31;929.41,623.77;936.11,625.69;941.86,621.85;1280.00,720.00;0.00,720.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <box label="traffic_light" source="manual" occluded="0" xtl="763.28" ytl="435.81" xbr="775.54" ybr="458.97" z_order="0">
+      <attribute name="color">unknown</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="761.84" ytl="422.08" xbr="772.75" ybr="431.88" z_order="0">
+      <attribute name="color">unknown</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+  </image>
+  <image id="7" name="TeamX_c02_008.jpg" width="1280" height="720">
+    <box label="traffic_light" source="manual" occluded="0" xtl="590.48" ytl="435.56" xbr="604.30" ybr="444.56" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="606.62" ytl="435.10" xbr="614.90" ybr="445.60" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="624.99" ytl="435.03" xbr="633.99" ybr="444.03" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="641.71" ytl="432.70" xbr="650.90" ybr="445.00" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="8.91" ytl="289.00" xbr="102.70" ybr="371.10" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="16.61" ytl="371.20" xbr="103.50" ybr="451.70" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <polygon label="drivable" source="manual" occluded="0" points="0.00,695.37;187.10,625.69;224.46,618.02;275.22,608.45;290.55,601.74;321.20,583.54;348.01,575.88;395.91,559.60;419.85,548.10;424.64,566.30;427.51,586.42;431.34,595.04;442.84,593.12;450.50,585.46;464.87,578.75;467.74,565.34;467.74,554.81;489.77,550.02;499.35,549.06;507.01,549.06;507.01,591.20;504.70,627.50;506.20,651.60;508.00,677.90;519.90,695.80;548.80,692.10;549.40,660.90;640.60,667.60;665.40,673.40;683.90,659.50;701.80,678.10;748.00,690.10;765.00,663.60;771.70,640.70;767.70,621.30;765.50,597.80;767.30,577.50;771.30,559.70;800.10,586.42;825.01,593.12;838.42,601.74;848.95,625.69;856.62,639.10;880.56,649.63;907.38,655.38;917.92,634.31;929.41,623.77;936.11,625.69;941.86,621.85;1280.00,720.00;0.00,720.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <box label="traffic_light" source="manual" occluded="0" xtl="764.04" ytl="435.67" xbr="776.30" ybr="458.83" z_order="0">
+      <attribute name="color">unknown</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="762.74" ytl="422.08" xbr="773.65" ybr="431.88" z_order="0">
+      <attribute name="color">unknown</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+  </image>
+  <image id="8" name="TeamX_c02_009.jpg" width="1280" height="720">
+    <box label="traffic_light" source="manual" occluded="0" xtl="591.20" ytl="435.00" xbr="604.30" ybr="444.00" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="606.03" ytl="435.30" xbr="613.60" ybr="442.88" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="627.90" ytl="434.76" xbr="637.90" ybr="443.76" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="642.45" ytl="434.00" xbr="650.50" ybr="444.30" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="0.00" ytl="285.91" xbr="91.00" ybr="370.10" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="0.00" ytl="373.83" xbr="93.30" ybr="452.00" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <polygon label="drivable" source="manual" occluded="0" points="0.00,695.37;187.10,625.69;224.46,618.02;275.22,608.45;290.55,601.74;321.20,583.54;348.01,575.88;395.91,559.60;419.85,548.10;424.64,566.30;427.51,586.42;431.34,595.04;442.84,593.12;450.50,585.46;464.87,578.75;467.74,565.34;467.74,554.81;489.77,550.02;499.35,549.06;507.01,549.06;507.01,591.20;504.70,627.50;506.20,651.60;508.00,677.90;519.90,695.80;548.80,692.10;549.40,660.90;640.60,667.60;665.40,673.40;683.90,659.50;701.80,678.10;748.00,690.10;765.00,663.60;771.70,640.70;767.70,621.30;765.50,597.80;767.30,577.50;771.30,559.70;800.10,586.42;825.01,593.12;838.42,601.74;848.95,625.69;856.62,639.10;880.56,649.63;907.38,655.38;917.92,634.31;929.41,623.77;936.11,625.69;941.86,621.85;1280.00,720.00;0.00,720.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <box label="traffic_light" source="manual" occluded="0" xtl="764.80" ytl="435.53" xbr="777.06" ybr="458.70" z_order="0">
+      <attribute name="color">unknown</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="763.63" ytl="422.08" xbr="774.55" ybr="431.88" z_order="0">
+      <attribute name="color">unknown</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+  </image>
+  <image id="9" name="TeamX_c02_010.jpg" width="1280" height="720">
+    <box label="traffic_light" source="manual" occluded="0" xtl="591.91" ytl="435.54" xbr="605.10" ybr="444.54" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="606.55" ytl="435.00" xbr="615.20" ybr="445.95" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="626.71" ytl="434.99" xbr="636.71" ybr="443.99" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="642.30" ytl="433.50" xbr="651.70" ybr="445.63" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="0.00" ytl="278.04" xbr="69.30" ybr="367.00" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="0.00" ytl="368.03" xbr="70.90" ybr="454.70" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <polygon label="drivable" source="manual" occluded="0" points="0.00,695.37;187.10,625.69;224.46,618.02;275.22,608.45;290.55,601.74;321.20,583.54;348.01,575.88;395.91,559.60;419.85,548.10;424.64,566.30;427.51,586.42;431.34,595.04;442.84,593.12;450.50,585.46;464.87,578.75;467.74,565.34;467.74,554.81;489.77,550.02;499.35,549.06;507.01,549.06;507.01,591.20;504.70,627.50;506.20,651.60;508.00,677.90;519.90,695.80;548.80,692.10;549.40,660.90;640.60,667.60;665.40,673.40;683.90,659.50;701.80,678.10;748.00,690.10;765.00,663.60;771.70,640.70;767.70,621.30;765.50,597.80;767.30,577.50;771.30,559.70;800.10,586.42;825.01,593.12;838.42,601.74;848.95,625.69;856.62,639.10;880.56,649.63;907.38,655.38;917.92,634.31;929.41,623.77;936.11,625.69;941.86,621.85;1280.00,720.00;0.00,720.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <box label="traffic_light" source="manual" occluded="0" xtl="765.56" ytl="435.39" xbr="777.82" ybr="458.56" z_order="0">
+      <attribute name="color">unknown</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="764.53" ytl="422.08" xbr="775.45" ybr="431.88" z_order="0">
+      <attribute name="color">unknown</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+  </image>
+  <image id="10" name="TeamX_c02_011.jpg" width="1280" height="720">
+    <box label="traffic_light" source="manual" occluded="0" xtl="591.70" ytl="436.10" xbr="606.20" ybr="445.10" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="607.60" ytl="435.50" xbr="615.40" ybr="445.50" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="628.70" ytl="434.20" xbr="638.70" ybr="444.20" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="643.40" ytl="434.10" xbr="653.20" ybr="445.10" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="1" xtl="0.00" ytl="265.29" xbr="59.00" ybr="359.90" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="1" xtl="0.00" ytl="358.71" xbr="56.03" ybr="456.30" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <polygon label="drivable" source="manual" occluded="0" points="0.00,695.37;187.10,625.69;224.46,618.02;275.22,608.45;290.55,601.74;321.20,583.54;348.01,575.88;395.91,559.60;419.85,548.10;424.64,566.30;427.51,586.42;431.34,595.04;442.84,593.12;450.50,585.46;464.87,578.75;467.74,565.34;467.74,554.81;489.77,550.02;499.35,549.06;507.01,549.06;507.01,591.20;504.70,627.50;506.20,651.60;508.00,677.90;519.90,695.80;548.80,692.10;549.40,660.90;640.60,667.60;665.40,673.40;683.90,659.50;701.80,678.10;748.00,690.10;765.00,663.60;771.70,640.70;767.70,621.30;765.50,597.80;767.30,577.50;771.30,559.70;800.10,586.42;825.01,593.12;838.42,601.74;848.95,625.69;856.62,639.10;880.56,649.63;907.38,655.38;917.92,634.31;929.41,623.77;936.11,625.69;941.86,621.85;1280.00,720.00;0.00,720.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <box label="traffic_light" source="manual" occluded="0" xtl="766.22" ytl="435.39" xbr="778.48" ybr="458.56" z_order="0">
+      <attribute name="color">unknown</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="765.55" ytl="422.32" xbr="776.47" ybr="432.12" z_order="0">
+      <attribute name="color">unknown</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+  </image>
+  <image id="11" name="TeamX_c02_012.jpg" width="1280" height="720">
+    <box label="traffic_light" source="manual" occluded="0" xtl="591.40" ytl="437.20" xbr="606.30" ybr="446.20" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="607.40" ytl="436.30" xbr="615.90" ybr="445.60" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="629.10" ytl="435.50" xbr="640.10" ybr="444.50" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="643.10" ytl="433.40" xbr="651.90" ybr="443.00" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="0.00" ytl="270.58" xbr="54.87" ybr="353.50" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="0.00" ytl="356.98" xbr="55.33" ybr="451.20" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <polygon label="drivable" source="manual" occluded="0" points="0.00,695.37;187.10,625.69;224.46,618.02;275.22,608.45;290.55,601.74;321.20,583.54;348.01,575.88;395.91,559.60;419.85,548.10;424.64,566.30;427.51,586.42;431.34,595.04;442.84,593.12;450.50,585.46;464.87,578.75;467.74,565.34;467.74,554.81;489.77,550.02;499.35,549.06;507.01,549.06;507.01,591.20;504.70,627.50;506.20,651.60;508.00,677.90;519.90,695.80;548.80,692.10;549.40,660.90;640.60,667.60;665.40,673.40;683.90,659.50;701.80,678.10;748.00,690.10;765.00,663.60;771.70,640.70;767.70,621.30;765.50,597.80;767.30,577.50;771.30,559.70;800.10,586.42;825.01,593.12;838.42,601.74;848.95,625.69;856.62,639.10;880.56,649.63;907.38,655.38;917.92,634.31;929.41,623.77;936.11,625.69;941.86,621.85;1280.00,720.00;0.00,720.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <box label="traffic_light" source="manual" occluded="0" xtl="766.88" ytl="435.39" xbr="779.14" ybr="458.56" z_order="0">
+      <attribute name="color">unknown</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="766.57" ytl="422.56" xbr="777.49" ybr="432.36" z_order="0">
+      <attribute name="color">unknown</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+  </image>
+  <image id="12" name="TeamX_c02_013.jpg" width="1280" height="720">
+    <box label="traffic_light" source="manual" occluded="0" xtl="589.97" ytl="436.31" xbr="606.30" ybr="446.31" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="607.79" ytl="438.00" xbr="613.60" ybr="445.23" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="626.80" ytl="434.79" xbr="636.80" ybr="443.79" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="644.01" ytl="433.23" xbr="653.50" ybr="443.70" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <polygon label="drivable" source="manual" occluded="0" points="0.00,695.37;187.10,625.69;224.46,618.02;275.22,608.45;290.55,601.74;321.20,583.54;348.01,575.88;395.91,559.60;419.85,548.10;424.64,566.30;427.51,586.42;431.34,595.04;442.84,593.12;450.50,585.46;464.87,578.75;467.74,565.34;467.74,554.81;489.77,550.02;499.35,549.06;507.01,549.06;507.01,591.20;504.70,627.50;506.20,651.60;508.00,677.90;519.90,695.80;548.80,692.10;549.40,660.90;640.60,667.60;665.40,673.40;683.90,659.50;701.80,678.10;748.00,690.10;765.00,663.60;771.70,640.70;767.70,621.30;765.50,597.80;767.30,577.50;771.30,559.70;800.10,586.42;825.01,593.12;838.42,601.74;848.95,625.69;856.62,639.10;880.56,649.63;907.38,655.38;917.92,634.31;929.41,623.77;936.11,625.69;941.86,621.85;1280.00,720.00;0.00,720.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <box label="traffic_light" source="manual" occluded="0" xtl="767.54" ytl="435.39" xbr="779.80" ybr="458.56" z_order="0">
+      <attribute name="color">unknown</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="767.59" ytl="422.80" xbr="778.51" ybr="432.60" z_order="0">
+      <attribute name="color">unknown</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+  </image>
+  <image id="13" name="TeamX_c02_014.jpg" width="1280" height="720">
+    <box label="traffic_light" source="manual" occluded="0" xtl="591.10" ytl="436.80" xbr="607.20" ybr="445.80" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="628.40" ytl="436.50" xbr="637.80" ybr="441.20" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <polygon label="drivable" source="manual" occluded="0" points="0.00,695.37;187.10,625.69;224.46,618.02;275.22,608.45;290.55,601.74;321.20,583.54;348.01,575.88;395.91,559.60;419.85,548.10;424.64,566.30;427.51,586.42;431.34,595.04;442.84,593.12;450.50,585.46;464.87,578.75;467.74,565.34;467.74,554.81;489.77,550.02;499.35,549.06;507.01,549.06;507.01,591.20;504.70,627.50;506.20,651.60;508.00,677.90;519.90,695.80;548.80,692.10;549.40,660.90;640.60,667.60;665.40,673.40;683.90,659.50;701.80,678.10;748.00,690.10;765.00,663.60;771.70,640.70;767.70,621.30;765.50,597.80;767.30,577.50;771.30,559.70;800.10,586.42;825.01,593.12;838.42,601.74;848.95,625.69;856.62,639.10;880.56,649.63;907.38,655.38;917.92,634.31;929.41,623.77;936.11,625.69;941.86,621.85;1280.00,720.00;0.00,720.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <box label="traffic_light" source="manual" occluded="0" xtl="768.20" ytl="435.39" xbr="780.46" ybr="458.56" z_order="0">
+      <attribute name="color">unknown</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="768.61" ytl="423.04" xbr="779.53" ybr="432.84" z_order="0">
+      <attribute name="color">unknown</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+  </image>
+  <image id="14" name="TeamX_c02_015.jpg" width="1280" height="720">
+    <box label="traffic_light" source="manual" occluded="0" xtl="592.00" ytl="439.40" xbr="606.10" ybr="443.90" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <polygon label="drivable" source="manual" occluded="0" points="0.00,695.37;187.10,625.69;224.46,618.02;275.22,608.45;290.55,601.74;321.20,583.54;348.01,575.88;395.91,559.60;419.85,548.10;424.64,566.30;427.51,586.42;431.34,595.04;442.84,593.12;450.50,585.46;464.87,578.75;467.74,565.34;467.74,554.81;489.77,550.02;499.35,549.06;507.01,549.06;507.01,591.20;504.70,627.50;506.20,651.60;508.00,677.90;519.90,695.80;548.80,692.10;549.40,660.90;640.60,667.60;665.40,673.40;683.90,659.50;701.80,678.10;748.00,690.10;765.00,663.60;771.70,640.70;767.70,621.30;765.50,597.80;767.30,577.50;771.30,559.70;800.10,586.42;825.01,593.12;838.42,601.74;848.95,625.69;856.62,639.10;880.56,649.63;907.38,655.38;917.92,634.31;929.41,623.77;936.11,625.69;941.86,621.85;1280.00,720.00;0.00,720.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <box label="traffic_light" source="manual" occluded="0" xtl="768.64" ytl="435.39" xbr="780.89" ybr="458.56" z_order="0">
+      <attribute name="color">unknown</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="768.80" ytl="423.04" xbr="779.71" ybr="432.84" z_order="0">
+      <attribute name="color">unknown</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+  </image>
+  <image id="15" name="TeamX_c02_016.jpg" width="1280" height="720">
+    <polygon label="drivable" source="manual" occluded="0" points="0.00,695.37;187.10,625.69;224.46,618.02;275.22,608.45;290.55,601.74;321.20,583.54;348.01,575.88;395.91,559.60;419.85,548.10;424.64,566.30;427.51,586.42;431.34,595.04;442.84,593.12;450.50,585.46;464.87,578.75;467.74,565.34;467.74,554.81;489.77,550.02;499.35,549.06;507.01,549.06;507.01,591.20;504.70,627.50;506.20,651.60;508.00,677.90;519.90,695.80;548.80,692.10;549.40,660.90;640.60,667.60;665.40,673.40;683.90,659.50;701.80,678.10;748.00,690.10;765.00,663.60;771.70,640.70;767.70,621.30;765.50,597.80;767.30,577.50;771.30,559.70;800.10,586.42;825.01,593.12;838.42,601.74;848.95,625.69;856.62,639.10;880.56,649.63;907.38,655.38;917.92,634.31;929.41,623.77;936.11,625.69;941.86,621.85;1280.00,720.00;0.00,720.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <box label="traffic_light" source="manual" occluded="0" xtl="769.07" ytl="435.39" xbr="781.33" ybr="458.56" z_order="0">
+      <attribute name="color">unknown</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="768.98" ytl="423.04" xbr="779.90" ybr="432.84" z_order="0">
+      <attribute name="color">unknown</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+  </image>
+  <image id="16" name="TeamX_c02_017.jpg" width="1280" height="720">
+    <polygon label="drivable" source="manual" occluded="0" points="0.00,695.37;187.10,625.69;224.46,618.02;275.22,608.45;290.55,601.74;321.20,583.54;348.01,575.88;395.91,559.60;419.85,548.10;424.64,566.30;427.51,586.42;431.34,595.04;442.84,593.12;450.50,585.46;464.87,578.75;467.74,565.34;467.74,554.81;489.77,550.02;499.35,549.06;507.01,549.06;507.01,591.20;504.70,627.50;506.20,651.60;508.00,677.90;519.90,695.80;548.80,692.10;549.40,660.90;640.60,667.60;665.40,673.40;683.90,659.50;701.80,678.10;748.00,690.10;765.00,663.60;771.70,640.70;767.70,621.30;765.50,597.80;767.30,577.50;771.30,559.70;800.10,586.42;825.01,593.12;838.42,601.74;848.95,625.69;856.62,639.10;880.56,649.63;907.38,655.38;917.92,634.31;929.41,623.77;936.11,625.69;941.86,621.85;1280.00,720.00;0.00,720.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <box label="traffic_light" source="manual" occluded="0" xtl="769.50" ytl="435.39" xbr="781.76" ybr="458.56" z_order="0">
+      <attribute name="color">unknown</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="769.17" ytl="423.04" xbr="780.08" ybr="432.84" z_order="0">
+      <attribute name="color">unknown</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+  </image>
+  <image id="17" name="TeamX_c02_018.jpg" width="1280" height="720">
+    <polygon label="drivable" source="manual" occluded="0" points="0.00,695.37;187.10,625.69;224.46,618.02;275.22,608.45;290.55,601.74;321.20,583.54;348.01,575.88;395.91,559.60;419.85,548.10;424.64,566.30;427.51,586.42;431.34,595.04;442.84,593.12;450.50,585.46;464.87,578.75;467.74,565.34;467.74,554.81;489.77,550.02;499.35,549.06;507.01,549.06;507.01,591.20;504.70,627.50;506.20,651.60;508.00,677.90;519.90,695.80;548.80,692.10;549.40,660.90;640.60,667.60;665.40,673.40;683.90,659.50;701.80,678.10;748.00,690.10;765.00,663.60;771.70,640.70;767.70,621.30;765.50,597.80;767.30,577.50;771.30,559.70;800.10,586.42;825.01,593.12;838.42,601.74;848.95,625.69;856.62,639.10;880.56,649.63;907.38,655.38;917.92,634.31;929.41,623.77;936.11,625.69;941.86,621.85;1280.00,720.00;0.00,720.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <box label="traffic_light" source="manual" occluded="0" xtl="769.94" ytl="435.39" xbr="782.19" ybr="458.56" z_order="0">
+      <attribute name="color">unknown</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="769.36" ytl="423.04" xbr="780.27" ybr="432.84" z_order="0">
+      <attribute name="color">unknown</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+  </image>
+  <image id="18" name="TeamX_c02_019.jpg" width="1280" height="720">
+    <polygon label="drivable" source="manual" occluded="0" points="0.00,695.37;187.10,625.69;224.46,618.02;275.22,608.45;290.55,601.74;321.20,583.54;348.01,575.88;395.91,559.60;419.85,548.10;424.64,566.30;427.51,586.42;431.34,595.04;442.84,593.12;450.50,585.46;464.87,578.75;467.74,565.34;467.74,554.81;489.77,550.02;499.35,549.06;507.01,549.06;507.01,591.20;504.70,627.50;506.20,651.60;508.00,677.90;519.90,695.80;548.80,692.10;549.40,660.90;640.60,667.60;665.40,673.40;683.90,659.50;701.80,678.10;748.00,690.10;765.00,663.60;771.70,640.70;767.70,621.30;765.50,597.80;767.30,577.50;771.30,559.70;800.10,586.42;825.01,593.12;838.42,601.74;848.95,625.69;856.62,639.10;880.56,649.63;907.38,655.38;917.92,634.31;929.41,623.77;936.11,625.69;941.86,621.85;1280.00,720.00;0.00,720.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <box label="traffic_light" source="manual" occluded="0" xtl="770.37" ytl="435.39" xbr="782.63" ybr="458.56" z_order="0">
+      <attribute name="color">unknown</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="769.54" ytl="423.04" xbr="780.46" ybr="432.84" z_order="0">
+      <attribute name="color">unknown</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+  </image>
+  <image id="19" name="TeamX_c02_020.jpg" width="1280" height="720">
+    <polygon label="drivable" source="manual" occluded="0" points="0.00,695.37;187.10,625.69;224.46,618.02;275.22,608.45;290.55,601.74;321.20,583.54;348.01,575.88;395.91,559.60;419.85,548.10;424.64,566.30;427.51,586.42;431.34,595.04;442.84,593.12;450.50,585.46;464.87,578.75;467.74,565.34;467.74,554.81;489.77,550.02;499.35,549.06;507.01,549.06;507.01,591.20;504.70,627.50;506.20,651.60;508.00,677.90;519.90,695.80;548.80,692.10;549.40,660.90;640.60,667.60;665.40,673.40;683.90,659.50;701.80,678.10;748.00,690.10;765.00,663.60;771.70,640.70;767.70,621.30;765.50,597.80;767.30,577.50;771.30,559.70;800.10,586.42;825.01,593.12;838.42,601.74;848.95,625.69;856.62,639.10;880.56,649.63;907.38,655.38;917.92,634.31;929.41,623.77;936.11,625.69;941.86,621.85;1280.00,720.00;0.00,720.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <box label="traffic_light" source="manual" occluded="0" xtl="770.80" ytl="435.39" xbr="783.06" ybr="458.56" z_order="0">
+      <attribute name="color">unknown</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="769.73" ytl="423.04" xbr="780.64" ybr="432.84" z_order="0">
+      <attribute name="color">unknown</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+  </image>
+</annotations>
